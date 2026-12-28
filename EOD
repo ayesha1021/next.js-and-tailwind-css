@@ -1,0 +1,3 @@
+The Counter component needs use client because it uses `useState` and `onClick` to manage state and handle user interactions in the browser.
+
+The About page doesn't need use client because it only displays static content and doesn't require state management or browser interactions, so it can remain a Server Component.
