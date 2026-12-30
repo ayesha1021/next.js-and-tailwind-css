@@ -16,8 +16,8 @@ type PageProps ={
         );
     }
 
-//     export function generateStaticParams() {
-//   return [
-//     { name: "Ayesha" },
-//   ];
-// }
+   export function generateStaticParams() {
+  return [
+    { name: "Ayesha" },
+  ];
+ }
